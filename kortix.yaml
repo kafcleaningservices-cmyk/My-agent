@@ -1,0 +1,13 @@
+kortix_version: 2
+default_agent: worker
+
+project:
+  name: kaf-cleaning-agent
+
+agents:
+  worker:
+    connectors: all
+    secrets: all
+    skills: all
+    kortix_permissions: all
+    workspace: { project_repository: true }
